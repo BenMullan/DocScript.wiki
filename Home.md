@@ -1,0 +1,7 @@
+# DocScript Documentation
+**The following resources are available:**
+- [FinalRC0_04032023_BenMullan_ALevelCS_ProgrammingProject_WriteUp.pdf](https://github.com/BenMullan/DocScript/files/11069792/FinalRC0_04032023_BenMullan_ALevelCS_ProgrammingProject_WriteUp.pdf)
+- [DocScript_Specification.pdf](https://github.com/BenMullan/DocScript/files/11069800/DocScript_Specification.pdf)
+- The Pictorial-Help built into DSIDE (`Ctrl` + `Shift` + `H`)
+- The [DocScript-in-3-Minutes Video](https://www.youtube.com/watch?v=ybl5pVSJOOk)
+- The [Sample DocScript Programs](https://github.com/BenMullan/DocScript/tree/master/_Resources/SamplePrograms)

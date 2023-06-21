@@ -5,5 +5,6 @@
 - The Pictorial-Help built into DSIDE (`Ctrl` + `Shift` + `H`)
 - The [DocScript-in-3-Minutes Video](https://www.youtube.com/watch?v=ybl5pVSJOOk)
 - The [Sample DocScript Programs](https://github.com/BenMullan/DocScript/tree/master/_Resources/SamplePrograms)
-<br/>
-DocScript is also avaliable [on SourceForge](https://sourceforge.net/projects/docscript-dc/).
+
+
+DocScript is also avaliable [on SourceForge](https://sourceforge.net/projects/docscript-dc/)

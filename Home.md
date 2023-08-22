@@ -8,4 +8,4 @@
 - The [DS-Pipelining ReadMe](https://github.com/BenMullan/DocScript/blob/master/_Resources/DSPipelining/_ReadMe.txt)
 
 
-DocScript is also avaliable [on SourceForge](https://sourceforge.net/projects/docscript-dc/)
+DocScript is also avaliable on [SourceForge](https://sourceforge.net/projects/docscript-dc/) and [Archive.ORG](https://archive.org/details/DocScript).
